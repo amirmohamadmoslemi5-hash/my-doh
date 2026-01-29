@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "my-doh",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "3bba5e45-293c-4cfc-aaef-bc3304eb17bf",
+			"database_name": "doh-template-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
